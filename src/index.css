@@ -1,0 +1,83 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --neon-cyan: #00f3ff;
+  --neon-pink: #ff00ff;
+  --neon-purple: #8a2be2;
+  --matrix-green: #00ff41;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #000;
+  color: white;
+  overflow-x: hidden;
+}
+
+.mission-os {
+  min-height: 100vh;
+}
+
+/* Theme System */
+.dark-cyber {
+  --primary: #00f3ff;
+  --secondary: #ff00ff;
+  --accent: #8a2be2;
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #111;
+}
+
+.soft-aurora {
+  --primary: #667eea;
+  --secondary: #764ba2;
+  --accent: #f093fb;
+  --bg-primary: #f8fafc;
+  --bg-secondary: #e2e8f0;
+}
+
+.carbon-pro {
+  --primary: #ffffff;
+  --secondary: #666666;
+  --accent: #000000;
+  --bg-primary: #000000;
+  --bg-secondary: #111111;
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.neon-glow {
+  box-shadow: 
+    0 0 10px var(--primary),
+    0 0 20px var(--primary),
+    0 0 40px var(--primary);
+}
+
+.text-glow {
+  text-shadow: 0 0 10px currentColor;
+}
+
+/* Smooth Scroll */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
