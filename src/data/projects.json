@@ -1,0 +1,36 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "AI Content Automation Platform",
+      "description": "AI-powered content generation and distribution system",
+      "longDescription": "A comprehensive platform that uses GPT-4 and computer vision to generate, optimize, and distribute content across multiple channels. Features real-time analytics and automated workflow management.",
+      "technologies": ["React", "Node.js", "Python", "OpenAI", "MongoDB", "AWS"],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "metrics": {
+        "performance": 95,
+        "users": "10K+",
+        "growth": 300
+      },
+      "category": "ai",
+      "featured": true
+    },
+    {
+      "id": "2",
+      "title": "3D E-Commerce Experience",
+      "description": "Immersive shopping with Three.js and AR",
+      "longDescription": "Next-generation e-commerce platform featuring 3D product visualization, augmented reality previews, and AI-powered recommendations. Built with performance and user experience as top priorities.",
+      "technologies": ["Next.js", "Three.js", "Blender", "Stripe", "Vercel"],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "metrics": {
+        "performance": 88,
+        "users": "50K+",
+        "growth": 150
+      },
+      "category": "web",
+      "featured": true
+    }
+  ]
+}

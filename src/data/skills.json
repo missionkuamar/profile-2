@@ -1,0 +1,44 @@
+{
+  "skills": [
+    {
+      "name": "React",
+      "level": 95,
+      "color": "#00f0ff",
+      "projects": 25,
+      "experience": "4+ years",
+      "category": "frontend"
+    },
+    {
+      "name": "TypeScript",
+      "level": 90,
+      "color": "#0066ff",
+      "projects": 20,
+      "experience": "3+ years",
+      "category": "frontend"
+    },
+    {
+      "name": "Node.js",
+      "level": 88,
+      "color": "#8b5cf6",
+      "projects": 18,
+      "experience": "3+ years",
+      "category": "backend"
+    },
+    {
+      "name": "Python",
+      "level": 85,
+      "color": "#ec4899",
+      "projects": 15,
+      "experience": "3+ years",
+      "category": "ai"
+    },
+    {
+      "name": "TensorFlow",
+      "level": 80,
+      "color": "#00f0ff",
+      "projects": 8,
+      "experience": "2+ years",
+      "category": "ai"
+    }
+  ]
+}

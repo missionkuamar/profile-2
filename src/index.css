@@ -1,83 +1,99 @@
-/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.cdnfonts.com/css/satoshi');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
-
 :root {
-  --neon-cyan: #00f3ff;
-  --neon-pink: #ff00ff;
-  --neon-purple: #8a2be2;
-  --matrix-green: #00ff41;
+  color-scheme: dark;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  font-family: 'Inter', sans-serif;
-  background: #000;
-  color: white;
+  font-family: 'Satoshi', sans-serif;
+  background: #0a0a0a;
+  color: #ffffff;
   overflow-x: hidden;
 }
 
-.mission-os {
-  min-height: 100vh;
+html {
+  scroll-behavior: smooth;
 }
 
-/* Theme System */
-.dark-cyber {
-  --primary: #00f3ff;
-  --secondary: #ff00ff;
-  --accent: #8a2be2;
-  --bg-primary: #0a0a0a;
-  --bg-secondary: #111;
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
 }
 
-.soft-aurora {
-  --primary: #667eea;
-  --secondary: #764ba2;
-  --accent: #f093fb;
-  --bg-primary: #f8fafc;
-  --bg-secondary: #e2e8f0;
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
 }
 
-.carbon-pro {
-  --primary: #ffffff;
-  --secondary: #666666;
-  --accent: #000000;
-  --bg-primary: #000000;
-  --bg-secondary: #111111;
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #00f0ff, #8b5cf6);
+  border-radius: 4px;
 }
 
-.glass-effect {
-  background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(45deg, #00c4cc, #7c3aed);
 }
 
-.neon-glow {
-  box-shadow: 
-    0 0 10px var(--primary),
-    0 0 20px var(--primary),
-    0 0 40px var(--primary);
+/* Text shimmer effect */
+.text-shimmer {
+  background: linear-gradient(
+    90deg,
+    #00f0ff 0%,
+    #8b5cf6 25%,
+    #00f0ff 50%,
+    #8b5cf6 75%,
+    #00f0ff 100%
+  );
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: text-shimmer 3s linear infinite;
 }
 
-.text-glow {
-  text-shadow: 0 0 10px currentColor;
+/* Cyberpunk grid background */
+.cyber-grid {
+  background-image: 
+    linear-gradient(rgba(0, 240, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 240, 255, 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
 }
 
-/* Smooth Scroll */
-html.lenis {
-  height: auto;
-}
-
-.lenis.lenis-smooth {
-  scroll-behavior: auto;
-}
-
-.lenis.lenis-smooth [data-lenis-prevent] {
-  overscroll-behavior: contain;
-}
-
-.lenis.lenis-stopped {
+/* Holographic effect */
+.holographic-card {
+  background: rgba(0, 240, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 240, 255, 0.2);
+  position: relative;
   overflow: hidden;
+}
+
+.holographic-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 240, 255, 0.1),
+    transparent
+  );
+  transition: left 0.5s;
+}
+
+.holographic-card:hover::before {
+  left: 100%;
 }

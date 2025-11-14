@@ -1,0 +1,356 @@
+import React, { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { ExternalLink, Github, Zap, Users, TrendingUp } from 'lucide-react';
+
+interface Project {
+  id: string;
+  title: string;
+  description: string;
+  longDescription: string;
+  technologies: string[];
+  githubUrl: string;
+  liveUrl?: string;
+  image: string;
+  metrics: {
+    performance: number;
+    users: string;
+    growth: number;
+  };
+  category: 'ai' | 'web' | 'mobile' | 'fullstack';
+  featured: boolean;
+}
+
+const projects: Project[] = [
+  {
+    id: '1',
+    title: 'AI Content Automation Platform',
+    description: 'AI-powered content generation and distribution system',
+    longDescription: 'A comprehensive platform that uses GPT-4 and computer vision to generate, optimize, and distribute content across multiple channels. Features real-time analytics and automated workflow management.',
+    technologies: ['React', 'Node.js', 'Python', 'OpenAI', 'MongoDB', 'AWS'],
+    githubUrl: 'https://github.com',
+    liveUrl: 'https://example.com',
+    image: '/api/placeholder/600/400',
+    metrics: {
+      performance: 95,
+      users: '10K+',
+      growth: 300
+    },
+    category: 'ai',
+    featured: true
+  },
+  {
+    id: '2',
+    title: '3D E-Commerce Experience',
+    description: 'Immersive shopping with Three.js and AR',
+    longDescription: 'Next-generation e-commerce platform featuring 3D product visualization, augmented reality previews, and AI-powered recommendations. Built with performance and user experience as top priorities.',
+    technologies: ['Next.js', 'Three.js', 'Blender', 'Stripe', 'Vercel'],
+    githubUrl: 'https://github.com',
+    liveUrl: 'https://example.com',
+    image: '/api/placeholder/600/400',
+    metrics: {
+      performance: 88,
+      users: '50K+',
+      growth: 150
+    },
+    category: 'web',
+    featured: true
+  },
+  {
+    id: '3',
+    title: 'Real-time Analytics Dashboard',
+    description: 'Enterprise-grade data visualization platform',
+    longDescription: 'A real-time analytics dashboard that processes millions of data points to provide actionable insights. Features custom charts, predictive analytics, and automated reporting.',
+    technologies: ['TypeScript', 'D3.js', 'WebSocket', 'PostgreSQL', 'Docker'],
+    githubUrl: 'https://github.com',
+    image: '/api/placeholder/600/400',
+    metrics: {
+      performance: 92,
+      users: '5K+',
+      growth: 200
+    },
+    category: 'fullstack',
+    featured: false
+  }
+];
+
+const ProjectDashboard: React.FC = () => {
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const [filter, setFilter] = useState<string>('all');
+
+  const categories = ['all', 'ai', 'web', 'mobile', 'fullstack'];
+
+  const filteredProjects = filter === 'all' 
+    ? projects 
+    : projects.filter(project => project.category === filter);
+
+  return (
+    <section id="projects" className="min-h-screen py-20 px-4 relative">
+      <div className="max-w-7xl mx-auto">
+        <motion.h2 
+          className="text-5xl md:text-6xl font-bold font-space-grotesk text-center mb-4 text-shimmer"
+          initial={{ opacity: 0, y: 50 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+        >
+          Project Command Center
+        </motion.h2>
+        
+        <motion.p 
+          className="text-xl text-cyber-cyan text-center mb-12 max-w-3xl mx-auto"
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
+        >
+          Mission-critical projects deployed with cutting-edge technology
+        </motion.p>
+
+        {/* Category Filter */}
+        <motion.div 
+          className="flex flex-wrap justify-center gap-4 mb-12"
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          transition={{ duration: 0.8, delay: 0.4 }}
+        >
+          {categories.map(category => (
+            <button
+              key={category}
+              onClick={() => setFilter(category)}
+              className={`px-6 py-3 rounded-full font-semibold transition-all duration-300 ${
+                filter === category
+                  ? 'bg-cyber-cyan text-cyber-black'
+                  : 'border border-cyber-cyan text-cyber-cyan hover:bg-cyber-cyan/10'
+              }`}
+            >
+              {category.charAt(0).toUpperCase() + category.slice(1)}
+            </button>
+          ))}
+        </motion.div>
+
+        {/* Projects Grid */}
+        <motion.div 
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16"
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          transition={{ duration: 0.8, delay: 0.6 }}
+        >
+          {filteredProjects.map((project, index) => (
+            <motion.div
+              key={project.id}
+              className={`holographic-card rounded-2xl overflow-hidden cursor-pointer group ${
+                project.featured ? 'lg:col-span-2' : ''
+              }`}
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: index * 0.1 }}
+              whileHover={{ y: -10, scale: 1.02 }}
+              onClick={() => setSelectedProject(project)}
+            >
+              {/* Project Image */}
+              <div className="relative h-48 overflow-hidden">
+                <div className="w-full h-full bg-gradient-to-br from-cyber-cyan/20 to-cyber-purple/20 flex items-center justify-center">
+                  <Zap className="w-12 h-12 text-cyber-cyan" />
+                </div>
+                <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <div className="text-cyber-cyan text-lg font-semibold">View Details</div>
+                </div>
+              </div>
+
+              {/* Project Info */}
+              <div className="p-6">
+                <div className="flex items-start justify-between mb-3">
+                  <h3 className="text-xl font-bold font-space-grotesk text-cyber-cyan">
+                    {project.title}
+                  </h3>
+                  {project.featured && (
+                    <span className="px-3 py-1 bg-cyber-pink text-cyber-black text-sm rounded-full font-semibold">
+                      Featured
+                    </span>
+                  )}
+                </div>
+                
+                <p className="text-gray-300 mb-4">{project.description}</p>
+                
+                {/* Technologies */}
+                <div className="flex flex-wrap gap-2 mb-4">
+                  {project.technologies.slice(0, 3).map(tech => (
+                    <span
+                      key={tech}
+                      className="px-3 py-1 bg-cyber-cyan/10 text-cyber-cyan text-sm rounded-full border border-cyber-cyan/30"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                  {project.technologies.length > 3 && (
+                    <span className="px-3 py-1 bg-cyber-purple/10 text-cyber-purple text-sm rounded-full border border-cyber-purple/30">
+                      +{project.technologies.length - 3} more
+                    </span>
+                  )}
+                </div>
+
+                {/* Metrics */}
+                <div className="flex justify-between text-sm text-gray-400">
+                  <div className="flex items-center gap-1">
+                    <Zap className="w-4 h-4 text-cyber-cyan" />
+                    <span>{project.metrics.performance}%</span>
+                  </div>
+                  <div className="flex items-center gap-1">
+                    <Users className="w-4 h-4 text-cyber-purple" />
+                    <span>{project.metrics.users}</span>
+                  </div>
+                  <div className="flex items-center gap-1">
+                    <TrendingUp className="w-4 h-4 text-cyber-pink" />
+                    <span>+{project.metrics.growth}%</span>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          ))}
+        </motion.div>
+
+        {/* Stats Summary */}
+        <motion.div
+          className="grid grid-cols-2 md:grid-cols-4 gap-6"
+          initial={{ opacity: 0, y: 50 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.8 }}
+        >
+          <div className="holographic-card rounded-2xl p-6 text-center">
+            <div className="text-3xl font-bold text-cyber-cyan mb-2">25+</div>
+            <div className="text-sm text-gray-400">Projects Completed</div>
+          </div>
+          <div className="holographic-card rounded-2xl p-6 text-center">
+            <div className="text-3xl font-bold text-cyber-purple mb-2">15+</div>
+            <div className="text-sm text-gray-400">Technologies</div>
+          </div>
+          <div className="holographic-card rounded-2xl p-6 text-center">
+            <div className="text-3xl font-bold text-cyber-pink mb-2">300%</div>
+            <div className="text-sm text-gray-400">Avg. Growth</div>
+          </div>
+          <div className="holographic-card rounded-2xl p-6 text-center">
+            <div className="text-3xl font-bold text-cyber-blue mb-2">10K+</div>
+            <div className="text-sm text-gray-400">Users Impacted</div>
+          </div>
+        </motion.div>
+      </div>
+
+      {/* Project Modal */}
+      <AnimatePresence>
+        {selectedProject && (
+          <motion.div
+            className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={() => setSelectedProject(null)}
+          >
+            <motion.div
+              className="holographic-card rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto"
+              initial={{ scale: 0.8, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.8, opacity: 0 }}
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="p-8">
+                <div className="flex justify-between items-start mb-6">
+                  <h3 className="text-3xl font-bold font-space-grotesk text-cyber-cyan">
+                    {selectedProject.title}
+                  </h3>
+                  <button
+                    onClick={() => setSelectedProject(null)}
+                    className="text-gray-400 hover:text-cyber-cyan transition-colors"
+                  >
+                    ✕
+                  </button>
+                </div>
+
+                <div className="grid lg:grid-cols-2 gap-8">
+                  <div>
+                    <div className="h-64 bg-gradient-to-br from-cyber-cyan/20 to-cyber-purple/20 rounded-2xl mb-6 flex items-center justify-center">
+                      <Zap className="w-16 h-16 text-cyber-cyan" />
+                    </div>
+                    
+                    <div className="flex gap-4 mb-6">
+                      {selectedProject.githubUrl && (
+                        <a
+                          href={selectedProject.githubUrl}
+                          className="flex items-center gap-2 px-4 py-2 bg-cyber-cyan text-cyber-black rounded-full font-semibold hover:shadow-lg hover:shadow-cyber-cyan/50 transition-all"
+                        >
+                          <Github className="w-4 h-4" />
+                          GitHub
+                        </a>
+                      )}
+                      {selectedProject.liveUrl && (
+                        <a
+                          href={selectedProject.liveUrl}
+                          className="flex items-center gap-2 px-4 py-2 border border-cyber-cyan text-cyber-cyan rounded-full font-semibold hover:bg-cyber-cyan/10 transition-all"
+                        >
+                          <ExternalLink className="w-4 h-4" />
+                          Live Demo
+                        </a>
+                      )}
+                    </div>
+                  </div>
+
+                  <div>
+                    <p className="text-gray-300 mb-6 leading-relaxed">
+                      {selectedProject.longDescription}
+                    </p>
+
+                    <div className="mb-6">
+                      <h4 className="text-lg font-semibold text-cyber-cyan mb-3">Technologies</h4>
+                      <div className="flex flex-wrap gap-2">
+                        {selectedProject.technologies.map(tech => (
+                          <span
+                            key={tech}
+                            className="px-3 py-1 bg-cyber-cyan/10 text-cyber-cyan text-sm rounded-full border border-cyber-cyan/30"
+                          >
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div>
+                      <h4 className="text-lg font-semibold text-cyber-cyan mb-3">Performance Metrics</h4>
+                      <div className="space-y-3">
+                        <div>
+                          <div className="flex justify-between text-sm mb-1">
+                            <span>Performance Score</span>
+                            <span>{selectedProject.metrics.performance}%</span>
+                          </div>
+                          <div className="w-full bg-gray-800 rounded-full h-2">
+                            <motion.div
+                              className="h-2 rounded-full bg-cyber-cyan"
+                              initial={{ width: 0 }}
+                              animate={{ width: `${selectedProject.metrics.performance}%` }}
+                              transition={{ duration: 1, delay: 0.2 }}
+                            />
+                          </div>
+                        </div>
+                        
+                        <div className="grid grid-cols-2 gap-4 text-sm">
+                          <div className="text-center p-3 bg-cyber-purple/10 rounded-xl">
+                            <Users className="w-6 h-6 text-cyber-purple mx-auto mb-1" />
+                            <div className="font-semibold">{selectedProject.metrics.users}</div>
+                            <div className="text-gray-400">Users</div>
+                          </div>
+                          <div className="text-center p-3 bg-cyber-pink/10 rounded-xl">
+                            <TrendingUp className="w-6 h-6 text-cyber-pink mx-auto mb-1" />
+                            <div className="font-semibold">+{selectedProject.metrics.growth}%</div>
+                            <div className="text-gray-400">Growth</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </section>
+  );
+};
+
+export default ProjectDashboard;
