@@ -10,18 +10,19 @@ interface Skill {
   color: string;
   projects: number;
   experience: string;
-  category: 'frontend' | 'backend' | 'ai' | 'tools';
+  category: 'frontend' | 'backend' | 'ai' | 'tools' | 'fullstack';
 }
 
 const skills: Skill[] = [
-  { name: 'React', level: 95, color: '#00f0ff', projects: 25, experience: '4+ years', category: 'frontend' },
-  { name: 'TypeScript', level: 90, color: '#0066ff', projects: 20, experience: '3+ years', category: 'frontend' },
-  { name: 'Node.js', level: 88, color: '#8b5cf6', projects: 18, experience: '3+ years', category: 'backend' },
-  { name: 'Python', level: 85, color: '#ec4899', projects: 15, experience: '3+ years', category: 'ai' },
-  { name: 'TensorFlow', level: 80, color: '#00f0ff', projects: 8, experience: '2+ years', category: 'ai' },
-  { name: 'Three.js', level: 85, color: '#0066ff', projects: 12, experience: '2+ years', category: 'frontend' },
-  { name: 'AWS', level: 82, color: '#8b5cf6', projects: 10, experience: '2+ years', category: 'tools' },
-  { name: 'MongoDB', level: 78, color: '#ec4899', projects: 14, experience: '2+ years', category: 'backend' },
+  { name: 'MERN Stack', level: 90, color: '#00f0ff', projects: 10, experience: '6 months', category: 'fullstack' },
+  { name: 'Express.js', level: 85, color: '#0066ff', projects: 12, experience: '6 months', category: 'backend' },
+  { name: 'C Programming', level: 80, color: '#8b5cf6', projects: 5, experience: '6 months', category: 'backend' },
+  { name: 'GitHub', level: 90, color: '#ec4899', projects: 40, experience: '6 months', category: 'tools' },
+  { name: 'Git', level: 88, color: '#00f0ff', projects: 40, experience: '6 months', category: 'tools' },
+  { name: 'Tailwind CSS', level: 90, color: '#0066ff', projects: 20, experience: '6 months', category: 'frontend' },
+  { name: 'Redux', level: 85, color: '#8b5cf6', projects: 10, experience: '6 months', category: 'frontend' },
+  { name: 'React Router DOM', level: 89, color: '#ec4899', projects: 15, experience: '6 months', category: 'frontend' },
+  { name: 'Cloudinary', level: 82, color: '#00f0ff', projects: 8, experience: '6 months', category: 'tools' },
 ];
 
 const SkillPlanet: React.FC<{ skill: Skill; position: [number, number, number]; onHover: (skill: Skill | null) => void }> = 

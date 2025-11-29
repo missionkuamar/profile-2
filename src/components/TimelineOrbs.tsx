@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Code, Globe, Brain, TrendingUp } from 'lucide-react';
+import { Code, Globe, Brain, TrendingUp, Wrench, Award } from 'lucide-react';
 
 interface TimelineEvent {
   id: string;
@@ -12,37 +12,89 @@ interface TimelineEvent {
 }
 
 const timelineEvents: TimelineEvent[] = [
+  // ⭐ Early 2024 — Beginning of Full-Stack Journey
   {
     id: '1',
-    title: 'Coding Journey Begins',
-    description: 'Started with web development fundamentals, building first websites and learning core programming concepts.',
-    year: '2019',
+    title: 'Portfolio Profile v4',
+    description: 'Simple fast-loading developer portfolio.',
+    year: 'Early 2024',
     icon: Code,
-    color: '#00f0ff'
+    color: '#00D4FF'
   },
   {
     id: '2',
-    title: 'First Production Projects',
-    description: 'Deployed full-stack applications for real clients, focusing on React, Node.js, and modern web technologies.',
-    year: '2020',
-    icon: Globe,
-    color: '#0066ff'
+    title: 'Portfolio Profile v5',
+    description: 'Clean and minimal portfolio template for developers.',
+    year: 'Mid 2024',
+    icon: Code,
+    color: '#00D4FF'
   },
   {
     id: '3',
-    title: 'AI & Automation Focus',
-    description: 'Started integrating AI/ML into applications, building content automation systems and intelligent features.',
-    year: '2021',
-    icon: Brain,
-    color: '#8b5cf6'
+    title: 'Portfolio Profile v6',
+    description: 'Feature-rich portfolio with micro-animations and sections.',
+    year: 'Mid 2024',
+    icon: Code,
+    color: '#00D4FF'
   },
+  // ⭐ Late 2024 — Mastering Tools (Tailwind, Redux, Cloudinary, Routing)
   {
     id: '4',
-    title: 'Senior Level Expertise',
-    description: 'Leading complex projects, mentoring developers, and architecting scalable systems for enterprise clients.',
-    year: '2022-Present',
+    title: 'Portfolio Profile v8',
+    description: 'A premium modern portfolio website with animations.',
+    year: 'Late 2024',
+    icon: Globe,
+    color: '#8B5CF6'
+  },
+  {
+    id: '5',
+    title: 'HooBank FinTech UI',
+    description: 'Modern banking landing page with gradients & animations.',
+    year: 'Late 2024',
     icon: TrendingUp,
-    color: '#ec4899'
+    color: '#8B5CF6'
+  },
+  {
+    id: '6',
+    title: 'React Admin Dashboard',
+    description: 'Analytics dashboard with charts & stats.',
+    year: 'Late 2024',
+    icon: Wrench,
+    color: '#8B5CF6'
+  },
+  // ⭐ Early 2025 — AI + Automation Stage
+  {
+    id: '7',
+    title: 'AI Chatbot Platform',
+    description: 'Fully responsive AI chat app using MERN & OpenAI.',
+    year: 'Early 2025',
+    icon: Brain,
+    color: '#EC4899'
+  },
+  // ⭐ Mid 2025 — Real-World FullStack Deployments
+  {
+    id: '8',
+    title: 'Instagram Clone',
+    description: 'A full-featured social media platform built with MERN.',
+    year: 'Mid 2025',
+    icon: Award,
+    color: '#F59E0B'
+  },
+  {
+    id: '9',
+    title: 'Job Portal Platform',
+    description: 'A MERN-based job portal for recruiters & job seekers.',
+    year: 'Mid 2025',
+    icon: Award,
+    color: '#F59E0B'
+  },
+  {
+    id: '10',
+    title: 'Real-Time Chat Web App',
+    description: 'A live chat app using MERN + Socket.io.',
+    year: 'Mid 2025',
+    icon: Award,
+    color: '#F59E0B'
   }
 ];
 
@@ -136,7 +188,7 @@ const TimelineOrbs: React.FC = () => {
           transition={{ duration: 0.8, delay: 0.6 }}
         >
           <div className="holographic-card rounded-2xl p-6 text-center">
-            <div className="text-3xl font-bold text-cyber-cyan mb-2">4+</div>
+            <div className="text-3xl font-bold text-cyber-cyan mb-2">1+</div>
             <div className="text-sm text-gray-400">Years Experience</div>
           </div>
           <div className="holographic-card rounded-2xl p-6 text-center">

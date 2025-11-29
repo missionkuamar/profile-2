@@ -23,12 +23,23 @@ interface Project {
 const projects: Project[] = [
   {
     id: '1',
-    title: 'AI Content Automation Platform',
-    description: 'AI-powered content generation and distribution system',
-    longDescription: 'A comprehensive platform that uses GPT-4 and computer vision to generate, optimize, and distribute content across multiple channels. Features real-time analytics and automated workflow management.',
-    technologies: ['React', 'Node.js', 'Python', 'OpenAI', 'MongoDB', 'AWS'],
-    githubUrl: 'https://github.com',
-    liveUrl: 'https://example.com',
+    title: 'AI Chatbot Platform',
+    description: 'Fully responsive AI chat application built with MERN, OpenAI, Context API & Tailwind CSS',
+    longDescription:
+      'A fully responsive AI chatbot built on the MERN stack that integrates OpenAI for natural language conversations. The frontend uses React with Context API for global state management and Tailwind CSS for modern, responsive UI. The backend is powered by Node.js and Express, with MongoDB for storing conversations and user data. The app supports smooth chat experience, loading states, and scalable API architecture for future features and multi-user support.',
+    technologies: [
+      'MERN Stack',
+      'React',
+      'Context API',
+      'JavaScript',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'OpenAI',
+      'Tailwind CSS'
+    ],
+    githubUrl: 'https://github.com/missionkuamar/chat-boat',
+    liveUrl: 'https://chat-boat-jfcy.onrender.com/',
     image: '/api/placeholder/600/400',
     metrics: {
       performance: 95,
@@ -40,37 +51,182 @@ const projects: Project[] = [
   },
   {
     id: '2',
-    title: '3D E-Commerce Experience',
-    description: 'Immersive shopping with Three.js and AR',
-    longDescription: 'Next-generation e-commerce platform featuring 3D product visualization, augmented reality previews, and AI-powered recommendations. Built with performance and user experience as top priorities.',
-    technologies: ['Next.js', 'Three.js', 'Blender', 'Stripe', 'Vercel'],
-    githubUrl: 'https://github.com',
-    liveUrl: 'https://example.com',
+    title: 'Instagram Clone',
+    description: 'A full-featured Instagram-style social media platform built with MERN',
+    longDescription:
+      'A fully responsive Instagram Clone built on the MERN stack. It includes user authentication, post uploads, image hosting via Cloudinary, likes, comments, explore feed, stories UI, and profile management. The frontend is styled using Tailwind CSS and ShadCN UI components, while Redux manages global state and React Router DOM ensures smooth navigation. Backend services handle secure JWT auth, media processing, and scalable data storage using MongoDB.',
+    technologies: [
+      'MERN Stack',
+      'React',
+      'Redux',
+      'React Router DOM',
+      'Tailwind CSS',
+      'ShadCN UI',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'Cloudinary',
+      'JavaScript'
+    ],
+    githubUrl: 'https://github.com/missionkuamar/Insta-clone-13-10-2025',
+    liveUrl: 'https://insta-clone-13-10-2025.onrender.com/',
     image: '/api/placeholder/600/400',
     metrics: {
-      performance: 88,
-      users: '50K+',
-      growth: 150
+      performance: 95,
+      users: '10K+',
+      growth: 300
     },
-    category: 'web',
+    category: 'fullstack',
     featured: true
   },
+
   {
     id: '3',
-    title: 'Real-time Analytics Dashboard',
-    description: 'Enterprise-grade data visualization platform',
-    longDescription: 'A real-time analytics dashboard that processes millions of data points to provide actionable insights. Features custom charts, predictive analytics, and automated reporting.',
-    technologies: ['TypeScript', 'D3.js', 'WebSocket', 'PostgreSQL', 'Docker'],
-    githubUrl: 'https://github.com',
+    title: 'Job Portal Platform',
+    description: 'A modern job portal for job seekers and recruiters built with MERN',
+    longDescription:
+      'A fully responsive Job Portal built using the MERN stack, featuring role-based authentication, job posting, job applications, user dashboards, resume uploads, and advanced filtering. The platform supports both recruiters and job seekers with separate functionalities, secure APIs, and optimized database design. Additional integrations include Cloudinary for resume/profile uploads, OpenAI-assisted job recommendations (optional), and modern UI styling for a smooth user experience.',
+    technologies: [
+      'MERN Stack',
+      'React',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'Redux',
+      'React Router DOM',
+      'Tailwind CSS',
+      'Cloudinary',
+      'OpenAI (optional)',
+      'JavaScript'
+    ],
+    githubUrl: 'https://github.com/missionkuamar/job-portal-13-11-2025',
+    liveUrl: 'https://job-portal-13-11-2025.onrender.com/',
     image: '/api/placeholder/600/400',
     metrics: {
-      performance: 92,
-      users: '5K+',
-      growth: 200
+      performance: 95,
+      users: '10K+',
+      growth: 300
     },
     category: 'fullstack',
     featured: false
-  }
+  },
+
+  {
+    id: '4',
+    title: 'Real-Time Chat Web App',
+    description: 'A modern real-time chat application with MERN, Socket.io & Tailwind CSS',
+    longDescription:
+      'A fully responsive real-time chat platform built using the MERN stack. It features instant messaging powered by Socket.io, secure JWT-based authentication, user profiles, typing indicators, read receipts, and real-time online status. The UI is crafted with TailwindCSS for a clean modern look, and the backend provides scalable WebSocket architecture. Supports both one-on-one chats and group conversations with media uploads via Cloudinary.',
+    technologies: [
+      'MERN Stack',
+      'React',
+      'Tailwind CSS',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'Socket.io',
+      'Cloudinary',
+      'JavaScript',
+      'Redux or Context API (optional)'
+    ],
+    githubUrl: 'https://github.com/missionkuamar/chat-web',
+    liveUrl: 'https://chat-web-j8lm.onrender.com/',
+    image: '/api/placeholder/600/400',
+    metrics: {
+      performance: 95,
+      users: '10K+',
+      growth: 300
+    },
+    category: 'fullstack',
+    featured: false
+  },
+
+  {
+    id: '5',
+    title: 'Portfolio Profile v8',
+    description: 'A premium modern portfolio website with animations and responsive UI.',
+    longDescription:
+      'A fully responsive portfolio UI built with modern React, TailwindCSS, and smooth animations. Optimized for performance, clean layout, and personal branding.',
+    technologies: ['React', 'TailwindCSS', 'Framer Motion', 'JavaScript'],
+    githubUrl: 'https://github.com/missionkuamar/profile-8',
+    liveUrl: 'https://profile-8.vercel.app/',
+    image: '/api/placeholder/600/400',
+    metrics: { performance: 98, users: '1K+', growth: 120 },
+    category: 'web',
+    featured: false
+  },
+  {
+    id: '6',
+    title: 'Portfolio Profile v5',
+    description: 'Clean and minimal portfolio template for developers.',
+    longDescription:
+      'A lightweight, minimalistic portfolio built using React and TailwindCSS showcasing clean UI components and smooth transitions.',
+    technologies: ['React', 'TailwindCSS', 'JavaScript'],
+    githubUrl: 'https://github.com/missionkuamar/profile-5',
+    liveUrl: 'https://profile-5-ten.vercel.app/',
+    image: '/api/placeholder/600/400',
+    metrics: { performance: 96, users: '800+', growth: 100 },
+    category: 'web',
+    featured: false
+  },
+  {
+    id: '7',
+    title: 'Portfolio Profile v6',
+    description: 'Feature-rich portfolio with micro-animations and sections.',
+    longDescription:
+      'An advanced React portfolio with multiple sections, transitions, and structured project showcases. Built with TailwindCSS & Framer Motion.',
+    technologies: ['React', 'TailwindCSS', 'Framer Motion'],
+    githubUrl: 'https://github.com/missionkuamar/profile-6',
+    liveUrl: 'https://profile-6.vercel.app/',
+    image: '/api/placeholder/600/400',
+    metrics: { performance: 97, users: '900+', growth: 110 },
+    category: 'web',
+    featured: false
+  },
+  {
+    id: '8',
+    title: 'Portfolio Profile v4',
+    description: 'Simple fast-loading developer portfolio.',
+    longDescription:
+      'Lightweight portfolio ideal for beginners with clean UI, fast loading, and easy customization.',
+    technologies: ['React', 'CSS', 'JavaScript'],
+    githubUrl: 'https://github.com/missionkuamar/profile-4',
+    liveUrl: 'https://profile-4.vercel.app/',
+    image: '/api/placeholder/600/400',
+    metrics: { performance: 95, users: '500+', growth: 80 },
+    category: 'web',
+    featured: false
+  },
+  {
+    id: '9',
+    title: 'HooBank FinTech UI',
+    description: 'Modern banking landing page with stunning gradients and animations.',
+    longDescription:
+      'A sleek FinTech landing page built with React and TailwindCSS, inspired by modern SaaS and finance UI trends.',
+    technologies: ['React', 'TailwindCSS', 'JavaScript'],
+    githubUrl: 'https://github.com/missionkuamar/project_hoobank-Ui',
+    liveUrl: 'https://project-hoobank-ui.vercel.app/',
+    image: '/api/placeholder/600/400',
+    metrics: { performance: 99, users: '2K+', growth: 180 },
+    category: 'web',
+    featured: false
+  },
+  {
+    id: '10',
+    title: 'React Admin Dashboard',
+    description: 'Analytics-driven admin dashboard with charts & stats.',
+    longDescription:
+      'A modern admin dashboard template with charts, tables, analytics, dark mode, and a clean UI built for real admin use cases.',
+    technologies: ['React', 'TailwindCSS', 'Recharts', 'JavaScript'],
+    githubUrl: 'https://github.com/missionkuamar/React-Admin-dashboard',
+    liveUrl: 'https://react-admin-dashboard-mbq9.vercel.app/',
+    image: '/api/placeholder/600/400',
+    metrics: { performance: 97, users: '1.5K+', growth: 150 },
+    category: 'web',
+    featured: false
+  },
+
+
 ];
 
 const ProjectDashboard: React.FC = () => {
@@ -79,14 +235,14 @@ const ProjectDashboard: React.FC = () => {
 
   const categories = ['all', 'ai', 'web', 'mobile', 'fullstack'];
 
-  const filteredProjects = filter === 'all' 
-    ? projects 
+  const filteredProjects = filter === 'all'
+    ? projects
     : projects.filter(project => project.category === filter);
 
   return (
     <section id="projects" className="min-h-screen py-20 px-4 relative">
       <div className="max-w-7xl mx-auto">
-        <motion.h2 
+        <motion.h2
           className="text-5xl md:text-6xl font-bold font-space-grotesk text-center mb-4 text-shimmer"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -94,8 +250,8 @@ const ProjectDashboard: React.FC = () => {
         >
           Project Command Center
         </motion.h2>
-        
-        <motion.p 
+
+        <motion.p
           className="text-xl text-cyber-cyan text-center mb-12 max-w-3xl mx-auto"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -105,7 +261,7 @@ const ProjectDashboard: React.FC = () => {
         </motion.p>
 
         {/* Category Filter */}
-        <motion.div 
+        <motion.div
           className="flex flex-wrap justify-center gap-4 mb-12"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -115,11 +271,10 @@ const ProjectDashboard: React.FC = () => {
             <button
               key={category}
               onClick={() => setFilter(category)}
-              className={`px-6 py-3 rounded-full font-semibold transition-all duration-300 ${
-                filter === category
+              className={`px-6 py-3 rounded-full font-semibold transition-all duration-300 ${filter === category
                   ? 'bg-cyber-cyan text-cyber-black'
                   : 'border border-cyber-cyan text-cyber-cyan hover:bg-cyber-cyan/10'
-              }`}
+                }`}
             >
               {category.charAt(0).toUpperCase() + category.slice(1)}
             </button>
@@ -127,7 +282,7 @@ const ProjectDashboard: React.FC = () => {
         </motion.div>
 
         {/* Projects Grid */}
-        <motion.div 
+        <motion.div
           className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -136,9 +291,8 @@ const ProjectDashboard: React.FC = () => {
           {filteredProjects.map((project, index) => (
             <motion.div
               key={project.id}
-              className={`holographic-card rounded-2xl overflow-hidden cursor-pointer group ${
-                project.featured ? 'lg:col-span-2' : ''
-              }`}
+              className={`holographic-card rounded-2xl overflow-hidden cursor-pointer group ${project.featured ? 'lg:col-span-2' : ''
+                }`}
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
@@ -167,9 +321,9 @@ const ProjectDashboard: React.FC = () => {
                     </span>
                   )}
                 </div>
-                
+
                 <p className="text-gray-300 mb-4">{project.description}</p>
-                
+
                 {/* Technologies */}
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.technologies.slice(0, 3).map(tech => (
@@ -268,7 +422,7 @@ const ProjectDashboard: React.FC = () => {
                     <div className="h-64 bg-gradient-to-br from-cyber-cyan/20 to-cyber-purple/20 rounded-2xl mb-6 flex items-center justify-center">
                       <Zap className="w-16 h-16 text-cyber-cyan" />
                     </div>
-                    
+
                     <div className="flex gap-4 mb-6">
                       {selectedProject.githubUrl && (
                         <a
@@ -327,7 +481,7 @@ const ProjectDashboard: React.FC = () => {
                             />
                           </div>
                         </div>
-                        
+
                         <div className="grid grid-cols-2 gap-4 text-sm">
                           <div className="text-center p-3 bg-cyber-purple/10 rounded-xl">
                             <Users className="w-6 h-6 text-cyber-purple mx-auto mb-1" />

@@ -31,6 +31,23 @@
       },
       "category": "web",
       "featured": true
+    },
+     {
+      "id": "2",
+      "title": "3D E-Commerce Experience",
+      "description": "Immersive shopping with Three.js and AR",
+      "longDescription": "Next-generation e-commerce platform featuring 3D product visualization, augmented reality previews, and AI-powered recommendations. Built with performance and user experience as top priorities.",
+      "technologies": ["Next.js", "Three.js", "Blender", "Stripe", "Vercel"],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "metrics": {
+        "performance": 88,
+        "users": "50K+",
+        "growth": 150
+      },
+      "category": "web",
+      "featured": true
     }
+    
   ]
 }

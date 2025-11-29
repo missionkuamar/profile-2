@@ -139,7 +139,7 @@ const ContactPortal: React.FC = () => {
               
               <div className="space-y-4">
                 <motion.a
-                  href="mailto:mission.kumar@example.com"
+                  href="missionk935@gmail.com"
                   className="flex items-center gap-4 p-4 rounded-xl border border-cyber-cyan/30 hover:bg-cyber-cyan/10 transition-all duration-300 group"
                   whileHover={{ x: 10 }}
                 >
@@ -148,12 +148,12 @@ const ContactPortal: React.FC = () => {
                   </div>
                   <div>
                     <div className="font-semibold text-cyber-cyan">Email</div>
-                    <div className="text-gray-400">mission.kumar@example.com</div>
+                    <div className="text-gray-400">missionk935@gmail.com</div>
                   </div>
                 </motion.a>
 
                 <motion.a
-                  href="https://github.com"
+                  href="https://github.com/missionkuamar"
                   className="flex items-center gap-4 p-4 rounded-xl border border-cyber-purple/30 hover:bg-cyber-purple/10 transition-all duration-300 group"
                   whileHover={{ x: 10 }}
                 >
@@ -162,12 +162,12 @@ const ContactPortal: React.FC = () => {
                   </div>
                   <div>
                     <div className="font-semibold text-cyber-purple">GitHub</div>
-                    <div className="text-gray-400">github.com/missionkumar</div>
+                    <div className="text-gray-400">https://github.com/missionkuamar</div>
                   </div>
                 </motion.a>
 
                 <motion.a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/mission-kumar-03b0742b4/"
                   className="flex items-center gap-4 p-4 rounded-xl border border-cyber-blue/30 hover:bg-cyber-blue/10 transition-all duration-300 group"
                   whileHover={{ x: 10 }}
                 >
@@ -176,7 +176,7 @@ const ContactPortal: React.FC = () => {
                   </div>
                   <div>
                     <div className="font-semibold text-cyber-blue">LinkedIn</div>
-                    <div className="text-gray-400">linkedin.com/in/missionkumar</div>
+                    <div className="text-gray-400">https://www.linkedin.com/in/mission-kumar-03b0742b4/</div>
                   </div>
                 </motion.a>
 
